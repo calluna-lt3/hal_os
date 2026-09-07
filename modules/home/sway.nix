@@ -188,8 +188,9 @@ in {
                 };
 
                 bars = [{
+                    command = "swaybar";
                     position = "top";
-                    trayOutput = null;
+                    trayOutput = "null";
                     workspaceNumbers = false;
                     statusCommand = "while ${config.users.users.mlwpsh.home}/.scripts/sway-bar/bar.sh; do sleep 1; done";
                     fonts = {

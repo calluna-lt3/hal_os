@@ -8,8 +8,6 @@
             "steam"
             "steam-unwrapped"
             "1password-cli"
-            "discord"
-            "discord-unwrapped"
             "virtualbox-extpack"
             "terraform"
             "osu-lazer-bin"
@@ -38,7 +36,6 @@
             # system tools
             curl
             htop
-            tmux
             unzip
             vim
             wget

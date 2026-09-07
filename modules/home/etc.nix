@@ -5,7 +5,6 @@
     config = lib.mkIf config.mallows.home.etc.enable {
         home-manager.users."mlwpsh" = {
             home.packages = with pkgs; [
-                discord
                 kdePackages.kdenlive
                 librewolf
                 nicotine-plus

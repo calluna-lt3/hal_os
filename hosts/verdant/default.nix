@@ -78,7 +78,7 @@ inputs.nixpkgs.lib.nixosSystem {
                                 { app_id = "librewolf"; }
                             ];
                             "${sway.ws3}" = [
-                                { class = "vesktop"; }
+                                { app_id = "vesktop"; }
                             ];
                         };
                         extraKeybindings = {

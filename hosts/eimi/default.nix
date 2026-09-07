@@ -78,6 +78,7 @@ inputs.nixpkgs.lib.nixosSystem {
                     steam.enable = true;
                     bash.enable = true;
                     git.enable = true;
+                    tmux.enable = true;
                     zathura.enable = true;
                     etc.enable = true;
                     sway = {
@@ -85,7 +86,7 @@ inputs.nixpkgs.lib.nixosSystem {
                         startup = [
                             { command = "foot tmux"; }
                             { command = "librewolf"; }
-                            { command = "discord"; }
+                            { command = "vesktop"; }
                             { command = "steam"; }
                             { command = "strawberry"; }
                         ];
@@ -112,7 +113,7 @@ inputs.nixpkgs.lib.nixosSystem {
                                 { app_id = "librewolf"; }
                             ];
                             "${sway.ws7}" = [
-                                { class = "discord"; }
+                                { app_id = "vesktop"; }
                                 { class = "Mumble"; }
                             ];
                             "${sway.ws8}" = [
@@ -166,7 +167,7 @@ inputs.nixpkgs.lib.nixosSystem {
                             "DP-1" = {
                                 mode = "1920x1080@144Hz";
                                 transform = "90";
-                                pos = "1920 0";
+                                pos = "1920 -300";
                                 bg = "${home}/storage/media/image/backgrounds/yes.jpg fill";
                             };
                         };

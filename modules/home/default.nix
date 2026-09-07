@@ -8,6 +8,7 @@
         ./git.nix
         ./steam.nix
         ./sway.nix
+        ./tmux.nix
         ./etc.nix
     ];
 
