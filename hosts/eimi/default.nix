@@ -79,6 +79,7 @@ inputs.nixpkgs.lib.nixosSystem {
                     bash.enable = true;
                     git.enable = true;
                     tmux.enable = true;
+                    foot.enable = true;
                     zathura.enable = true;
                     etc.enable = true;
                     sway = {

@@ -4,12 +4,13 @@
     imports = [
         ./1password.nix
         ./bash.nix
-        ./zathura.nix
+        ./etc.nix
+        ./foot.nix
         ./git.nix
         ./steam.nix
         ./sway.nix
         ./tmux.nix
-        ./etc.nix
+        ./zathura.nix
     ];
 
     # <3

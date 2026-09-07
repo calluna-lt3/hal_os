@@ -75,7 +75,6 @@ in {
     };
     config = lib.mkIf config.mallows.home.sway.enable {
         environment.systemPackages = with pkgs; [
-            foot
             bemenu
             grim
             slurp
