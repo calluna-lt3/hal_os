@@ -13,6 +13,7 @@
             "osu-lazer-bin"
             "reaper"
             "via"
+            "unrar"
         ];
 
         environment.systemPackages = with pkgs; [
