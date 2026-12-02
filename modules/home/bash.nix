@@ -43,6 +43,7 @@
                 "sf" = "cd '$(dirname $(find $HOME/storage $HOME/ -type f | fzf ))'";
                 "sd" = "cd '$(find $HOME/storage/ $HOME/ -type d | fzf)'";
                 "tfd" = "cd $HOME/.local/share/Steam/steamapps/common/Team\\ Fortress\\ 2/tf";
+                "dfd" = "cd $HOME/storage/games/steam/steamapps/common/Deadlock/game/citadel";
                 "config" = "/usr/bin/env git --git-dir=$HOME/.cfg/ --work-tree=$HOME";
                 "tfcfg" = "/usr/bin/env git --git-dir=$HOME/.local/share/Steam/steamapps/common/Team\\ Fortress\\ 2/.cfg  --work-tree=$HOME/.local/share/Steam/steamapps/common/Team\\ Fortress\\ 2/";
 

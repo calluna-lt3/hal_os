@@ -12,6 +12,7 @@
             "terraform"
             "osu-lazer-bin"
             "reaper"
+            "via"
         ];
 
         environment.systemPackages = with pkgs; [
@@ -62,6 +63,7 @@
             xdg-utils
             restic
             cifs-utils
+            via
         ];
 
         fonts.packages = with pkgs; [
