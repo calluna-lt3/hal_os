@@ -41,6 +41,7 @@
             vim
             wget
             zip
+            unrar
 
             # extra
             fastfetch
@@ -54,16 +55,13 @@
             ccache
             temurin-bin-17
             terraform
-            osu-lazer-bin
             croc
             xdg-desktop-portal-wlr
             vesktop
             xhost
             xauth
             xdg-utils
-            restic
             cifs-utils
-            via
         ];
 
         fonts.packages = with pkgs; [

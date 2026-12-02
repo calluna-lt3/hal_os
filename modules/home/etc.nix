@@ -15,12 +15,9 @@
                 ripgrep
                 strawberry
                 krita
-                weechat
                 rustfmt
                 thunar
                 cockatrice
-                calibre
-                reaper
                 protontricks
             ];
         };
