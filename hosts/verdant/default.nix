@@ -62,6 +62,7 @@ inputs.nixpkgs.lib.nixosSystem {
                     bash.enable = true;
                     steam.enable = false;
                     git.enable = true;
+                    xdg.enable = true;
                     zathura.enable = true;
                     etc.enable = true;
                     sway = {

@@ -2,11 +2,12 @@
 let
     downloadDirectory = "${config.users.users.mlwpsh.home}/storage/downloads";
 in {
-    options.mallows.xdg.enable = lib.mkEnableOption "xD gg";
-    config = lib.mkIf config.xdg.networking.enable {
-        xdg = {
+    options.mallows.home.xdg.enable = lib.mkEnableOption "xD gg";
+    config = lib.mkIf config.mallows.home.xdg.enable {
+        home-manager.users."mlwpsh".programs.xdg = {
             enable = true;
             userDirs = {
+                enable = true;
                 createDirectories = false;
                 download = downloadDirectory;
                 music = downloadDirectory;

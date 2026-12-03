@@ -10,6 +10,7 @@
         ./steam.nix
         ./sway.nix
         ./tmux.nix
+        ./xdg.nix
         ./zathura.nix
     ];
 
