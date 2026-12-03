@@ -13,6 +13,7 @@
         ./lua.nix
         ./ssh.nix
         ./python.nix
+        ./xdg.nix
         ./etc.nix
     ];
 }
